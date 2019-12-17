@@ -16,12 +16,6 @@ Tejas  ![Tejas](https://github.com/jaginiakhil/django_real_estate/blob/master/me
 ## App Description
 Our web application provides the client with services such as buying  and selling  properties. It allows the user to search for any property according to his criteria of requirement.
 
-## MVP
-* Browse through property listings
-* Search properties and filter them based on location, amenities, number of bedrooms, price
-* Enquiry about Property directly to realtor
-* Register and Login which will let user keep track of their previous enquiries
-
 ## Presentation
 [PowerPoint Presentation](https://drive.google.com/open?id=13HW0PVl_0H1jSK-0MfYOBRupZjrWiAGR)
 
