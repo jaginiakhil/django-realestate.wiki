@@ -44,7 +44,7 @@ Our web application provides the client with services such as buying  and sellin
 [Test Cases](https://drive.google.com/open?id=11ChFOac4ek6bB5EOm7I14aJKr6rNbMFa)
 
 ## Source Code
-[GitHub Link](https://github.com/jaginiakhil/django_realestate)
+[GitHub Link](https://github.com/jaginiakhil/django-realestate)
 
 ## Communication
 * Slack
