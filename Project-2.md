@@ -23,8 +23,8 @@ Our web application provides the client with services such as buying  and sellin
 [User Manual](https://drive.google.com/open?id=1FfXjRvugKwqbgDao6h5OurF483GqRvtM)
 
 ## Presentation
-* [Sprint 1 Presentation](https://drive.google.com/open?id=13HW0PVl_0H1jSK-0MfYOBRupZjrWiAGR)
-* [Sprint 2 Presentation](https://drive.google.com/open?id=13HW0PVl_0H1jSK-0MfYOBRupZjrWiAGR)
+* [Sprint 1 Presentation](https://drive.google.com/file/d/1KYrAI7p1HYrXUVwDxVHZvX-IbrrCrWfg/view)
+* [Sprint 2 Presentation](https://drive.google.com/open?id=1bfaq61dyk2-hDbp0vx3eYEfQVJ4k2zER)
 * [Sprint 3 Presentation](https://drive.google.com/open?id=13HW0PVl_0H1jSK-0MfYOBRupZjrWiAGR)
 * [Sprint 4 Presentation](https://drive.google.com/open?id=13HW0PVl_0H1jSK-0MfYOBRupZjrWiAGR)
 
@@ -35,9 +35,9 @@ Our web application provides the client with services such as buying  and sellin
 * [Sprint 4](https://drive.google.com/open?id=11ChFOac4ek6bB5EOm7I14aJKr6rNbMFa)
 
 ## Project Demo Video
-* [Sprint 1 Demo](https://drive.google.com/open?id=1aZwLEFeOm_oa_Mshq8dw_vgbnrz3sTFW)
-* [Sprint 2 Demo](https://drive.google.com/open?id=1aZwLEFeOm_oa_Mshq8dw_vgbnrz3sTFW)
-* [Sprint 3 Demo](https://drive.google.com/open?id=1aZwLEFeOm_oa_Mshq8dw_vgbnrz3sTFW)
+* [Sprint 1 Demo](https://drive.google.com/file/d/1kCp8_4GvHbhSVDiw0gLL_51hNpuRdfgf/view)
+* [Sprint 2 Demo](https://drive.google.com/open?id=1nUEoGD9Dime_Jvg1CuD7rXZhoVyPSenn)
+* [Sprint 3 Demo](https://drive.google.com/open?id=1ercX7BATOox5eSUL879MbBsymjhaoYhZ)
 * [Sprint 4 Demo](https://drive.google.com/open?id=1aZwLEFeOm_oa_Mshq8dw_vgbnrz3sTFW)
 
 ## Test Cases
